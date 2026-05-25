@@ -1,0 +1,102 @@
+{
+  "Belandur_Traffic.mp3": {
+    "transcript": "Bellandur mein kya kar raha hai tu? Kis work se gaya hai vahan per?",
+    "locality": "Bellandur",
+    "condition": "Traffic"
+  },
+  "HSR Layout_Traffic.mp3": {
+    "transcript": "HSR Layout se kitna dur hai voh jagah",
+    "locality": "HSR Layout",
+    "condition": "Traffic"
+  },
+  "Yehlanka_Traffic.mp3": {
+    "transcript": "Yelahanka mein aaye ho, abhi to samajh mein nahi aa raha kahan jaane ko, suggest kar jaldi",
+    "locality": "Yelahanka",
+    "condition": "Traffic"
+  },
+  "Hebbar_Traffic.mp3": {
+    "transcript": "Hebbal bahut dur hai mere liye, abhi to nahi, main baad mein dekhta hoon",
+    "locality": "Hebbal",
+    "condition": "Traffic"
+  },
+  "Rajajinagar_Traffic.mp3": {
+    "transcript": "Rajajinagar mein kahan rehte hain? Fauji Colony mein? Exactly kahan par aana hai, yeh batao.",
+    "locality": "Rajajinagar",
+    "condition": "Traffic"
+  },
+  "Chikkabanavara_Whispered.mp3": {
+    "transcript": "Kisi kaam se Chikkabanavara gaya hoon",
+    "locality": "Chikkabanavara",
+    "condition": "Whispered"
+  },
+  "Doddanekundi_Rushed.mp3": {
+    "transcript": "Doddanekundi jaana hai hum logon ko aaj",
+    "locality": "Doddanekundi",
+    "condition": "Rushed"
+  },
+  "Electronic City_Quiet Room.mp3": {
+    "transcript": "Mujhe pata hai Electronic City mein kya kya hai",
+    "locality": "Electronic City",
+    "condition": "Quiet Room"
+  },
+  "Hesaraghatta_Whispered.mp3": {
+    "transcript": "Main to abhi Hesaraghatta mein hoon",
+    "locality": "Hesaraghatta",
+    "condition": "Whispered"
+  },
+  "Indiranagar_Quiet Room.mp3": {
+    "transcript": "Haan, main Indiranagar aaya hoon kisi kaam se",
+    "locality": "Indiranagar",
+    "condition": "Quiet Room"
+  },
+  "Jayanagar_Traffic.mp3": {
+    "transcript": "Abhi Jayanagar ja raha hoon, on the way",
+    "locality": "Jayanagar",
+    "condition": "Traffic"
+  },
+  "Kengeri_Rushed.mp3": {
+    "transcript": "Haan main Kengeri mein rahata hoon",
+    "locality": "Kengeri",
+    "condition": "Rushed"
+  },
+  "Koramangala_Quiet Room.mp3": {
+    "transcript": "Haan main Koramangala mein rahata hun",
+    "locality": "Koramangala",
+    "condition": "Quiet Room"
+  },
+  "Kothanur Dinne_Whispered.mp3": {
+    "transcript": "Kothanur Dinne kis kaam se ja raha hai tu?",
+    "locality": "Kothanur Dinne",
+    "condition": "Whispered"
+  },
+  "Marathahalli_Quiet Room.mp3": {
+    "transcript": "Bhai tu Marathahalli kis kaam se ja raha hai?",
+    "locality": "Marathahalli",
+    "condition": "Quiet Room"
+  },
+  "Rajarajeshwarinagar_Whispered.mp3": {
+    "transcript": "Raat ko Rajarajeshwarinagar milte hain dinner ke liye, fir vahan baat karenge",
+    "locality": "Rajarajeshwarinagar",
+    "condition": "Whispered"
+  },
+  "Thalaghattapura_Rushed.mp3": {
+    "transcript": "Thalaghattapura ja raha hoon kisi kaam se",
+    "locality": "Thalaghattapura",
+    "condition": "Rushed"
+  },
+  "Thanisandra_Whispered.mp3": {
+    "transcript": "Thanisandra mein kahan mil sakte hain hum?",
+    "locality": "Thanisandra",
+    "condition": "Whispered"
+  },
+  "Upanagara_Rushed.mp3": {
+    "transcript": "Upanagara kis cheez ke liye famous hai, batana",
+    "locality": "Upanagara",
+    "condition": "Rushed"
+  },
+  "Whitefield_Quiet Room.mp3": {
+    "transcript": "Afternoon mein Whitefield mein milte hain lunch ke liye",
+    "locality": "Whitefield",
+    "condition": "Quiet Room"
+  }
+}

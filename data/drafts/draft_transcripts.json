@@ -1,0 +1,102 @@
+{
+  "Belandur_Traffic.mp3": {
+    "text": "व़लानजुर मिक्या कर रहे तूने कि समरक सिगया वाँँँँँँ",
+    "detected_language": "hi",
+    "latency_sec": 3.379873275756836
+  },
+  "Chikkabanavara_Whispered.mp3": {
+    "text": "Kdyžiko Wirajéhom teď",
+    "detected_language": "cs",
+    "latency_sec": 11.05249285697937
+  },
+  "Doddanekundi_Rushed.mp3": {
+    "text": "II Purdisnara",
+    "detected_language": "hi",
+    "latency_sec": 18.96521282196045
+  },
+  "Electronic City_Quiet Room.mp3": {
+    "text": "مجھے پتے علیکٹوننک شکی میں کیا ہے",
+    "detected_language": "hi",
+    "latency_sec": 4.286031246185303
+  },
+  "HSR Layout_Traffic.mp3": {
+    "text": "अचे सरने चे कितना तूरे वूज़ा",
+    "detected_language": "hi",
+    "latency_sec": 3.201565980911255
+  },
+  "Hebbar_Traffic.mp3": {
+    "text": "Hebi Bandar matte τουnio",
+    "detected_language": "id",
+    "latency_sec": 11.250449895858765
+  },
+  "Hesaraghatta_Whispered.mp3": {
+    "text": "Demad beya je Sarkatta me ge",
+    "detected_language": "hi",
+    "latency_sec": 10.988124370574951
+  },
+  "Indiranagar_Quiet Room.mp3": {
+    "text": "அப்பி இந்திரனக்கு ராயில் கிச்சிக்காம் சே",
+    "detected_language": "ml",
+    "latency_sec": 3.4949522018432617
+  },
+  "Jayanagar_Traffic.mp3": {
+    "text": "Abhi Jai Nagar Jarao on the way",
+    "detected_language": "hi",
+    "latency_sec": 2.734112024307251
+  },
+  "Kengeri_Rushed.mp3": {
+    "text": "ayo liquid",
+    "detected_language": "id",
+    "latency_sec": 9.396477937698364
+  },
+  "Koramangala_Quiet Room.mp3": {
+    "text": ", لا أشارها dairy",
+    "detected_language": "ar",
+    "latency_sec": 10.478892803192139
+  },
+  "Kothanur Dinne_Whispered.mp3": {
+    "text": "Coltanzurtine an usability",
+    "detected_language": "it",
+    "latency_sec": 10.67259693145752
+  },
+  "Marathahalli_Quiet Room.mp3": {
+    "text": "بہت مرتہ حالی کس کم چجا رہے",
+    "detected_language": "ur",
+    "latency_sec": 2.8537654876708984
+  },
+  "Rajajinagar_Traffic.mp3": {
+    "text": "Raja Lupon P prata",
+    "detected_language": "hi",
+    "latency_sec": 13.644274234771729
+  },
+  "Rajarajeshwarinagar_Whispered.mp3": {
+    "text": "Radh свои rata raat любовoughtent",
+    "detected_language": "hi",
+    "latency_sec": 41.35349225997925
+  },
+  "Standard recording 1.mp3": {
+    "text": "Thalakatta puraya huiji kaam se",
+    "detected_language": "hi",
+    "latency_sec": 3.0247421264648438
+  },
+  "Thanisandra_Whispered.mp3": {
+    "text": "�OSHK",
+    "detected_language": "ko",
+    "latency_sec": 12.907017469406128
+  },
+  "Upanagara_Rushed.mp3": {
+    "text": "Παναγραγίς σκληφίμα σε βαθανο.",
+    "detected_language": "el",
+    "latency_sec": 3.0660693645477295
+  },
+  "Whitefield_Quiet Room.mp3": {
+    "text": "Aftown分me Y IT VIDEUMY MILLTH ALANCH GALIA",
+    "detected_language": "hi",
+    "latency_sec": 10.641071081161499
+  },
+  "Yehlanka_Traffic.mp3": {
+    "text": "Sonara Thaisvan Deer Weng Nab что cooler lighter solar Fire",
+    "detected_language": "hi",
+    "latency_sec": 45.861112117767334
+  }
+}

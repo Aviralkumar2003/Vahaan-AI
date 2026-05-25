@@ -1,0 +1,102 @@
+{
+  "Belandur_Traffic.mp3": {
+    "text": "بیلاندور میں کیا کر رہے تو؟ کس ورک سے گیا ہے وہاں پر",
+    "detected_language": "ur",
+    "latency_sec": 10.065358638763428
+  },
+  "Chikkabanavara_Whispered.mp3": {
+    "text": "Кисикамся, чикапа, новая раяху!",
+    "detected_language": "ru",
+    "latency_sec": 8.565682888031006
+  },
+  "Doddanekundi_Rushed.mp3": {
+    "text": "तो दानी कुन्टी जाने हम जोगो को आज",
+    "detected_language": "hi",
+    "latency_sec": 9.77853012084961
+  },
+  "Electronic City_Quiet Room.mp3": {
+    "text": "मुजे पता है एल्ट्रोनिक शिक्टी में क्या क्या है?",
+    "detected_language": "hi",
+    "latency_sec": 31.75320267677307
+  },
+  "HSR Layout_Traffic.mp3": {
+    "text": "ایچ سار لیا اُس سے کتنا دور اگو جگہ",
+    "detected_language": "ur",
+    "latency_sec": 6.023693561553955
+  },
+  "Hebbar_Traffic.mp3": {
+    "text": "आप बाद बहुत दूरे मेरे यें अबि तो नहीं आप बादिम देखतों",
+    "detected_language": "hi",
+    "latency_sec": 8.268805742263794
+  },
+  "Hesaraghatta_Whispered.mp3": {
+    "text": "बद्वाबी आज़र कटबे हो",
+    "detected_language": "hi",
+    "latency_sec": 7.368177652359009
+  },
+  "Indiranagar_Quiet Room.mp3": {
+    "text": "� halls lang far green ᵗ ᵗ ᵘ ᵔ �ّᵀᵉ ᵉ ᵕᵝᵉ ᵎᵂᵝᵖᵉ ᵋᵗ ᶜᵝᵕᵃ ᵈ� into the Zack library.",
+    "detected_language": "si",
+    "latency_sec": 83.18599224090576
+  },
+  "Jayanagar_Traffic.mp3": {
+    "text": "अभी जायना गर जारा हू एंगा वेव।",
+    "detected_language": "hi",
+    "latency_sec": 7.939588785171509
+  },
+  "Kengeri_Rushed.mp3": {
+    "text": "अमें कि अंगीरी मेरे तो",
+    "detected_language": "hi",
+    "latency_sec": 7.012654542922974
+  },
+  "Koramangala_Quiet Room.mp3": {
+    "text": "CEW",
+    "detected_language": "bn",
+    "latency_sec": 109.32370185852051
+  },
+  "Kothanur Dinne_Whispered.mp3": {
+    "text": "खुर्टन लुर्टिने किस खाम सुजार है तु",
+    "detected_language": "hi",
+    "latency_sec": 21.11609649658203
+  },
+  "Marathahalli_Quiet Room.mp3": {
+    "text": "बही तो मराटा लाई के जारें?",
+    "detected_language": "hi",
+    "latency_sec": 18.775220155715942
+  },
+  "Rajajinagar_Traffic.mp3": {
+    "text": "राजा जी नगर में तार है ते तो पोज्ग या वो में अंच्याक प्रान नहीं ये बदे है।",
+    "detected_language": "hi",
+    "latency_sec": 25.754504680633545
+  },
+  "Rajarajeshwarinagar_Whispered.mp3": {
+    "text": "रादको राजर राजी शूर की नकर मिल तेर टिनर की लिए फिर वाबात करेंगे",
+    "detected_language": "hi",
+    "latency_sec": 27.65976595878601
+  },
+  "Standard recording 1.mp3": {
+    "text": "ताल खटा पूराया उईजि खाम से",
+    "detected_language": "hi",
+    "latency_sec": 18.02970290184021
+  },
+  "Thanisandra_Whispered.mp3": {
+    "text": "Varie anni intrompere鄭 Slok",
+    "detected_language": "it",
+    "latency_sec": 56.90808463096619
+  },
+  "Upanagara_Rushed.mp3": {
+    "text": "Ο Πάνεκαρας και η Συγκλήφη μου σε πατάνω.",
+    "detected_language": "el",
+    "latency_sec": 13.744606018066406
+  },
+  "Whitefield_Quiet Room.mp3": {
+    "text": "अखनूल में वाईट वीड़ में मिलते है लान्ज कर लिए",
+    "detected_language": "hi",
+    "latency_sec": 25.971717834472656
+  },
+  "Yehlanka_Traffic.mp3": {
+    "text": "ये नंका मे आए वो अबी दो समझ में नहीं आरे का जाने कुप सज़िस्ट कर जल्दूं",
+    "detected_language": "hi",
+    "latency_sec": 55.46122121810913
+  }
+}

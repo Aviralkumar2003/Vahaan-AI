@@ -1,0 +1,8 @@
+Model,Avg WER,Locality Match (LNA),Avg Latency,Cost per 1000 Mins
+google-asr-en,39.89%,73.7%,450 ms,$6.00
+google-asr-hi,104.56%,100.0%,450 ms,$6.00
+deepgram-nova2,106.78%,42.1%,2064 ms,$4.30
+openai-whisper-api,106.32%,10.5%,1786 ms,$6.00
+whisper-tiny,109.06%,5.3%,4264 ms,$0.00 (Self-hosted)
+whisper-base,103.68%,5.3%,6306 ms,$0.00 (Self-hosted)
+whisper-small,111.00%,31.6%,20298 ms,$0.00 (Self-hosted)
